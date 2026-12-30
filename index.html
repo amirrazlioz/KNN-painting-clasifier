@@ -1011,6 +1011,9 @@
 
     <!-- ניווט 4 שלבים -->
     <nav id="stepper" class="stepper" aria-label="שלבי הפעילות"></nav>
+    <div style="background:#ecfeff;border:1px solid #a5f3fc;border-radius:12px;padding:10px 16px;margin:10px 0;direction:rtl;text-align:right;font-size:0.95rem;color:#155e75;">
+      <strong>שאלת הפעילות:</strong> איך אנחנו יודעים שהמחשב סיווג נכון, ומה קורה כשהוא טועה?
+    </div>
 
     <!-- שלב 1: דאטה-סט ותחושות + הוספת ציור לדאטה-סט -->
     <section id="panel-0" class="panel">
@@ -1025,6 +1028,26 @@
         </div>
         <div class="chips-row"><button id="toggleAddFormBtn" type="button" class="btn btn-teal">+ הוסף ציור</button><button id="exportBtn" type="button" class="btn">ייצוא הציורים שלי</button><label class="btn">ייבוא ציורים<input id="importInput" type="file" accept=".json" multiple hidden></label></div>
       </div>
+            <div class="student-instr" style="background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#92400e;font-size:0.95rem;margin-bottom:6px;">מה עושים בשלב הזה</div>
+        <div style="font-size:0.93rem;line-height:1.75;color:#78350f;">
+<p style="margin:0 0 6px;">זה המאגר שהאלגוריתם מסתמך עליו. כל כרטיס הוא ציור עם הקטגוריה שלו ועשרת ערכי המאפיינים.</p>
+          <p style="margin:0;">אפשר לסנן לפי קטגוריה.</p>
+        </div>
+      </div>
+
+<div class="research-q" style="background:#f0fdfa;border:1px solid #99f6e4;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#115e59;font-size:0.95rem;margin-bottom:6px;">שאלות חקר לשלב הזה</div>
+        <ol style="margin:0;padding-inline-start:22px;font-size:0.92rem;line-height:1.7;color:#134e4a;">
+          <li>בחרו שלוש קטגוריות וספרו כמה ציורים יש בכל אחת. מה זה אומר על מה שהאלגוריתם יכול ללמוד?</li>
+          <li>אם קטגוריה אחת מיוצגת בפחות ציורים, מה לדעתכם יקרה כשהיא תסווג?</li>
+        </ol>
+      </div>
+      <div class="answers" style="margin:12px 0;">
+        <label for="ans-0" style="font-weight:800;color:#115e59;font-size:0.92rem;">התשובות שלי</label>
+        <textarea id="ans-0" rows="3" placeholder="כתבו כאן את התשובה לשאלות שלמעלה" style="width:100%;margin-top:6px;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.92rem;direction:rtl;text-align:right;font-family:inherit;"></textarea>
+      </div>
+
 
       <!-- טופס הוספת ציור חדש לדאטה-סט -->
       <form id="addDatasetForm" class="add-form hidden">
@@ -1150,6 +1173,27 @@
           <h2>2. ציור</h2>
         </div>
       </div>
+            <div class="student-instr" style="background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#92400e;font-size:0.95rem;margin-bottom:6px;">מה עושים בשלב הזה</div>
+        <div style="font-size:0.93rem;line-height:1.75;color:#78350f;">
+<p style="margin:0 0 6px;">ציירו ציור שמתאר את היום שלכם. אין תשובה נכונה - הציור שלכם הוא הנתון שהאלגוריתם יסווג.</p>
+          <p style="margin:0 0 6px;"><strong>ציור מהדמיון</strong> מצייר עבורכם ציור לדוגמה מאחת משבע הקטגוריות: יום מבחנים, יום רגוע ומנוחה, יום חברתי ותוסס, יום בית ספר ושגרה, יום ספורט ותנועה, יום יצירה ופרויקט, יום הפכפך ומפתיע. לחצו עליו כמה פעמים ותראו איך נראה יום שונה.</p>
+          <p style="margin:0;">אחרי שציירתם, בחרו את סוג היום שהכי מתאים בעיניכם. זו ההגדרה שלכם, ובשלב 4 נשווה אותה למה שהאלגוריתם מחליט.</p>
+        </div>
+      </div>
+
+<div class="research-q" style="background:#f0fdfa;border:1px solid #99f6e4;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#115e59;font-size:0.95rem;margin-bottom:6px;">שאלות חקר לשלב הזה</div>
+        <ol style="margin:0;padding-inline-start:22px;font-size:0.92rem;line-height:1.7;color:#134e4a;">
+          <li>איך תציירו את היום שלכם כך שמישהו אחר יזהה אותו?</li>
+          <li>מה החלטתם להדגיש בציור ומה השארתם בחוץ, ולמה?</li>
+        </ol>
+      </div>
+      <div class="answers" style="margin:12px 0;">
+        <label for="ans-1" style="font-weight:800;color:#115e59;font-size:0.92rem;">התשובות שלי</label>
+        <textarea id="ans-1" rows="3" placeholder="כתבו כאן את התשובה לשאלות שלמעלה" style="width:100%;margin-top:6px;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.92rem;direction:rtl;text-align:right;font-family:inherit;"></textarea>
+      </div>
+
 
       <div class="draw-toolbar">
         <button id="t-brush" type="button" class="btn btn-active-tool">מכחול</button>
@@ -1186,13 +1230,38 @@
           <h2>3. דירוג 10 מאפיינים</h2>
         </div>
       </div>
+            <div class="student-instr" style="background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#92400e;font-size:0.95rem;margin-bottom:6px;">מה עושים בשלב הזה</div>
+        <div style="font-size:0.93rem;line-height:1.75;color:#78350f;">
+<p style="margin:0 0 6px;">דרגו כל מאפיין בין שני הקצוות, לפי מה שאתם רואים בציור שלכם.</p>
+          <p style="margin:0;"><strong>חשב מהציור</strong> נותן הערכה אוטומטית של אותם עשרת המאפיינים. השוו אותה לדירוג שלכם - הפער ביניהם הוא נקודת הדיון. אם תרצו לחזור לערכים ששמרתם, לחצו "החזר את הערכים ששמרתי".</p>
+        </div>
+      </div>
+
+<div class="research-q" style="background:#f0fdfa;border:1px solid #99f6e4;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#115e59;font-size:0.95rem;margin-bottom:6px;">שאלות חקר לשלב הזה</div>
+        <ol style="margin:0;padding-inline-start:22px;font-size:0.92rem;line-height:1.7;color:#134e4a;">
+          <li>דרגו את עשרת המאפיינים לפי הציור שלכם.</li>
+          <li>עכשיו לחצו על “חשב מהציור”. באיזה מאפיין ההערכה שלכם והאלגוריתם חלוקים?</li>
+          <li>מי צודק בעיניכם, ומה זה אומר על מי שמגדיר את המאפיינים?</li>
+        </ol>
+      </div>
+      <div class="answers" style="margin:12px 0;">
+        <label for="ans-2" style="font-weight:800;color:#115e59;font-size:0.92rem;">התשובות שלי</label>
+        <textarea id="ans-2" rows="3" placeholder="כתבו כאן את התשובה לשאלות שלמעלה" style="width:100%;margin-top:6px;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.92rem;direction:rtl;text-align:right;font-family:inherit;"></textarea>
+      </div>
+
 
       <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
         <button id="autoFillBtn" type="button" class="btn btn-teal-soft">חשב מהציור</button>
+        <button id="saveMyFeatsBtn" type="button" class="btn btn-primary">שמור ערכי מאפיינים שלי</button>
+        <button id="restoreMyFeatsBtn" type="button" class="btn">החזר את הערכים ששמרתי</button>
+        <span id="featsStatus" style="font-size:0.88rem;font-weight:700;color:#0f766e;"></span>
         <span id="autoHint" class="hidden"></span>
       </div>
 
       <div id="slidersArea" class="sliders-grid-2"></div>
+      <div id="featsCompare" class="hidden" style="margin-top:14px;direction:rtl;text-align:right;"></div>
       <div id="userFeelingFitLine" class="hidden"></div>
 
     </section>
@@ -1201,13 +1270,47 @@
     <section id="panel-3" class="panel hidden">
       <div class="panel-foot">
         <button type="button" onclick="goStep(2)" class="btn">→ שלב 3</button>
-        <button type="button" onclick="window.print()" class="btn btn-primary">הדפסה</button>
+        
       </div>
 
       <div class="panel-head">
         <div>
           <h2>4. K, מרחקים ו-Cross-Validation</h2>
         </div>
+      </div>
+            <div class="student-instr" style="background:#fffbeb;border:1px solid #fde68a;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#92400e;font-size:0.95rem;margin-bottom:6px;">מה עושים בשלב הזה</div>
+        <div style="font-size:0.93rem;line-height:1.75;color:#78350f;">
+<p style="margin:0 0 6px;">בחרו K וראו למי שייכים השכנים הקרובים ביותר, ואז הריצו Cross-Validation.</p>
+          <p style="margin:0;">הדיוק הממוצע מראה כמה המערכת מצליחה, והשונות בין ה-folds מראה כמה היא יציבה. נסו גם 3-Fold וגם LOO ותשוו.</p>
+        </div>
+      </div>
+
+<div class="research-q" style="background:#f0fdfa;border:1px solid #99f6e4;border-radius:12px;padding:12px 16px;margin:14px 0;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#115e59;font-size:0.95rem;margin-bottom:6px;">שאלות חקר לשלב הזה</div>
+        <ol style="margin:0;padding-inline-start:22px;font-size:0.92rem;line-height:1.7;color:#134e4a;">
+          <li>מצאו את ה-K עם הדיוק הגבוה. מה קורה ב-K=1 ומה קורה כשה-K גדול?</li>
+          <li>הריצו Cross-Validation. למה הדיוק משתנה בין folds כשהם אמורים למדוד את אותו דבר?</li>
+          <li>מה הגבול של השיטה הזאת, ואיפה היא תטעה גם אם תבחרו K טוב?</li>
+        
+          <li>לחצו "ערבב Dataset" והריצו Cross-Validation שוב: מה השתנה, ולמה?</li></ol>
+      </div>
+      <div class="answers" style="margin:12px 0;">
+        <label for="ans-3" style="font-weight:800;color:#115e59;font-size:0.92rem;">התשובות שלי</label>
+        <textarea id="ans-3" rows="3" placeholder="כתבו כאן את התשובה לשאלות שלמעלה" style="width:100%;margin-top:6px;border:1px solid #cbd5e1;border-radius:10px;padding:10px;font-size:0.92rem;direction:rtl;text-align:right;font-family:inherit;"></textarea>
+      </div>
+
+
+      <div style="margin-top:16px;padding:14px 16px;border:1px solid #bae6fd;background:#f0f9ff;border-radius:12px;direction:rtl;text-align:right;">
+        <div style="font-weight:800;color:#0c4a6e;font-size:0.98rem;margin-bottom:8px;">הסיווג של הציור שלך</div>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+          <button id="classifyMineBtn" type="button" class="btn btn-teal">סווג את הציור שלי</button>
+          <button id="saveMineBtn" type="button" class="btn btn-primary">שמור ציור, מאפיינים וסיווג</button>
+          <button id="downloadMineBtn" type="button" class="btn">הורדת תמונה עם הסיווג</button>
+          <button id="openSummaryBtn" type="button" class="btn btn-teal-soft">דף סיכום</button>
+          <span id="saveMineStatus" style="font-size:0.85rem;font-weight:700;color:#0f766e;"></span>
+        </div>
+        <div id="myClassifyBox" style="margin-top:10px;font-size:0.92rem;color:#0c4a6e;"></div>
       </div>
 
       <div class="cv-box">
@@ -1294,10 +1397,38 @@
         <div id="allDistancesGrid" class="cards-grid-5"></div>
       </div>
 
-    </section>
+    
+      
+</section>
   </div>
 
-  <script>
+    <style>
+    @media print {
+      @page { margin: 12mm; }
+      html, body { background: #fff !important; }
+      body > *:not(#summaryOverlay) { display: none !important; }
+      #summaryOverlay { position: static !important; display: block !important; background: #fff !important; padding: 0 !important; margin: 0 !important; inset: auto !important; overflow: visible !important; }
+      #summarySheet { box-shadow: none !important; border: 0 !important; border-radius: 0 !important; max-width: 100% !important; width: 100% !important; padding: 0 !important; }
+      .no-print { display: none !important; }
+      #summarySheet img { max-width: 100% !important; }
+    }
+  </style>
+
+  <div id="summaryOverlay" style="position:fixed;inset:0;background:rgba(15,23,42,.55);z-index:9999;display:none;align-items:flex-start;justify-content:center;overflow:auto;padding:24px;">
+    <div id="summarySheet" style="background:#fff;border-radius:14px;max-width:900px;width:100%;padding:24px;direction:rtl;text-align:right;">
+      <div class="no-print" style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;flex-wrap:wrap;">
+        <h2 style="margin:0;color:#0c4a6e;font-size:1.3rem;">דף סיכום</h2>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button id="printSummaryBtn" class="btn btn-primary" type="button">שמירה כ-PDF</button>
+          <button id="imgSummaryBtn" class="btn" type="button">שמירת תמונת הציור עם הערכים</button>
+          <button id="closeSummaryBtn" class="btn" type="button">סגור</button>
+        </div>
+      </div>
+      <div id="summaryBody"></div>
+    </div>
+  </div>
+
+<script>
     const STEPS = [
       { title: "1. דאטה-סט", sub: "200 ציורים", sec: 10 * 60 },
       { title: "2. ציור", sub: "קנבס ודמיון", sec: 10 * 60 },
@@ -2695,7 +2826,7 @@
       FEATS.forEach((ft) => {
         const inp = document.getElementById("in_" + ft.key);
         const lbl = document.getElementById("val_" + ft.key);
-        const val = Math.max(1, Math.min(5, Number(rating[ft.key]) || 3));
+        const val = featClamp(rating[ft.key]);
         rating[ft.key] = val;
         if (inp) inp.value = String(val);
         if (lbl) lbl.textContent = String(val);
@@ -2709,12 +2840,273 @@
       box.textContent = "";
     }
 
+    function saveMyFeats() {
+      try {
+        const rec = { when: new Date().toISOString(), mine: { ...myRating }, site: { ...(autoRating || {}) } };
+        const key = "knn_my_feats";
+        const all = JSON.parse(sessionStorage.getItem(key) || "[]");
+        all.push(rec);
+        sessionStorage.setItem(key, JSON.stringify(all));
+        return "נשמר בדפדפן (" + all.length + " שמירות).";
+      } catch (e) {
+        return "השמירה בדפדפן לא הצליחה.";
+      }
+    }
+
+    function renderFeatsCompare(doSave) {
+      const box = document.getElementById("featsCompare");
+      if (!box) return;
+      const auto = autoRating || {};
+      const rows = FEATS.map((ft) => {
+        const mine = Number(myRating[ft.key]) || 0;
+        const theirs = Number(auto[ft.key]);
+        const hasTheirs = Number.isFinite(theirs) && theirs > 0;
+        const gap = hasTheirs ? (mine - theirs) : null;
+        const gapTxt = gap === null ? "—" : (gap > 0 ? "+" + gap : String(gap));
+        const bg = (gap !== null && Math.abs(gap) >= 2) ? "background:#fef3c7;" : "";
+        return "<tr style=\"" + bg + "\">" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:right;\">" + ft.name + "</td>" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700;\">" + mine + "</td>" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700;\">" + (hasTheirs ? theirs : "—") + "</td>" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:center;\">" + gapTxt + "</td>" +
+        "</tr>";
+      }).join("");
+      const savedMsg = doSave ? saveMyFeats() : "";
+      box.className = "";
+      box.innerHTML =
+        '<div style="font-weight:800;color:#115e59;font-size:0.98rem;margin-bottom:6px;">הדירוג שלי מול הערכת האתר</div>' +
+        '<table style="width:100%;border-collapse:collapse;font-size:0.9rem;background:#fff;">' +
+          '<thead><tr style="background:#f0fdfa;color:#115e59;">' +
+            '<th style="padding:6px 8px;text-align:right;">מאפיין</th>' +
+            '<th style="padding:6px 8px;">הדירוג שלי</th>' +
+            '<th style="padding:6px 8px;">הערכת האתר</th>' +
+            '<th style="padding:6px 8px;">פער</th>' +
+          '</tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<div style="margin-top:8px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;">' +
+          '<span style="font-size:0.85rem;color:#0f766e;">' + savedMsg + '</span>' +
+        '</div>' +
+        '<div style="margin-top:6px;font-size:0.82rem;color:#475569;">שורות בצהוב הן פער של 2 נקודות ומעלה בין הדירוג שלכם להערכת האתר.</div>';
+    }
+
+
+    function featDistance(f1, f2) {
+      let sum = 0;
+      FEATS.forEach((ft) => {
+        const a = Number(f1[ft.key]) || 0;
+        const bb = Number(f2[ft.key]) || 0;
+        sum += (a - bb) * (a - bb);
+      });
+      return Math.sqrt(sum);
+    }
+
+    function classifyMyDrawing() {
+      const hasMine = FEATS.some((ft) => Number(myRating[ft.key]));
+      const query = hasMine ? { ...myRating } : { ...rating };
+      const data = getWorkingDataset().map((item) => ({
+        cat: item.cat,
+        name: item.name || "",
+        d: featDistance(query, item.f || {})
+      }));
+      data.sort((x, y) => x.d - y.d);
+      const k = Math.max(1, Math.min(kParam, data.length));
+      const neighbors = data.slice(0, k);
+      const res = classifyFromNeighbors(neighbors);
+      return { query, k, neighbors, predictedCat: res.predictedCat, votes: res.votes };
+    }
+
+    function downloadMyImage(onDone) {
+      const c = classifyMyDrawing();
+      const W = 1000, H = 830;
+      const out = document.createElement("canvas");
+      out.width = W; out.height = H;
+      const g = out.getContext("2d");
+      g.fillStyle = "#ffffff"; g.fillRect(0, 0, W, H);
+      try { g.direction = "rtl"; } catch (e) {}
+      g.textAlign = "right";
+      g.fillStyle = "#0c4a6e";
+      g.font = "bold 30px system-ui, -apple-system, Segoe UI, sans-serif";
+      g.fillText("הסיווג של הציור שלי", W - 40, 56);
+
+      const availW = W - 80, availH = 300;
+      const scale = Math.min(availW / canvas.width, availH / canvas.height);
+      const dw = canvas.width * scale, dh = canvas.height * scale;
+      const dx = 40 + (availW - dw) / 2, dy = 80;
+      g.strokeStyle = "#e2e8f0"; g.lineWidth = 2;
+      g.strokeRect(40, 80, availW, availH);
+      g.drawImage(canvas, dx, dy, dw, dh);
+
+      g.fillStyle = "#0f766e";
+      g.font = "bold 26px system-ui, -apple-system, Segoe UI, sans-serif";
+      g.fillText("סיווג: " + c.predictedCat + "   (K = " + c.k + ")", W - 40, 424);
+
+      const colFeature = W - 60, colMine = W - 360, colSite = W - 520, colGap = W - 680;
+      g.font = "bold 20px system-ui, -apple-system, Segoe UI, sans-serif";
+      g.fillStyle = "#115e59";
+      g.fillText("מאפיין", colFeature, 466);
+      g.fillText("שלי", colMine, 466);
+      g.fillText("האתר", colSite, 466);
+      g.fillText("פער", colGap, 466);
+      g.strokeStyle = "#cbd5e1"; g.beginPath(); g.moveTo(40, 478); g.lineTo(W - 40, 478); g.stroke();
+
+      g.font = "18px system-ui, -apple-system, Segoe UI, sans-serif";
+      FEATS.forEach((ft, i) => {
+        const y = 508 + i * 28;
+        const mine = Number(myRating[ft.key]) || 0;
+        const site = Number((autoRating || {})[ft.key]);
+        const hasSite = Number.isFinite(site) && site > 0;
+        const gap = hasSite ? (mine - site) : null;
+        if (gap !== null && Math.abs(gap) >= 2) {
+          g.fillStyle = "#fef3c7"; g.fillRect(40, y - 19, W - 80, 26);
+        }
+        g.fillStyle = "#134e4a";
+        g.fillText(ft.name, colFeature, y);
+        g.fillText(String(mine), colMine, y);
+        g.fillText(hasSite ? String(site) : "-", colSite, y);
+        g.fillText(gap === null ? "-" : (gap > 0 ? "+" + gap : String(gap)), colGap, y);
+      });
+
+      g.fillStyle = "#64748b";
+      g.font = "16px system-ui, -apple-system, Segoe UI, sans-serif";
+      g.fillText(new Date().toLocaleDateString("he-IL"), W - 40, H - 26);
+
+      out.toBlob((blob) => {
+        if (!blob) { if (onDone) onDone(false); return; }
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "my-drawing-classification.png";
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        if (onDone) onDone(true);
+      }, "image/png");
+    }
+
+    function renderMyClassify() {
+      const box = document.getElementById("myClassifyBox");
+      if (!box) return null;
+      const c = classifyMyDrawing();
+      const shown = c.neighbors.slice(0, Math.min(20, c.neighbors.length));
+      const near = shown.map((n) =>
+        "<li>" + (n.name ? n.name + " - " : "") + n.cat + " (מרחק " + n.d.toFixed(2) + ")</li>"
+      ).join("");
+      const tally = Object.keys(c.votes).sort((a, bb) => c.votes[bb] - c.votes[a])
+        .map((cat) => cat + ": " + c.votes[cat]).join(" | ");
+      box.innerHTML =
+        '<div style="font-weight:800;margin-bottom:4px;">הסיווג: ' + c.predictedCat + ' (K = ' + c.k + ')</div>' +
+        '<div style="margin-bottom:6px;">ההצבעות של ' + c.k + ' השכנים: ' + tally + '</div>' +
+        '<div style="margin-bottom:4px;">השכנים הקרובים וסיווגם:</div>' +
+        '<ul style="margin:0;padding-inline-start:20px;">' + near + '</ul>';
+      return c;
+    }
+
+    function saveMineRecord() {
+      try {
+        const c = classifyMyDrawing();
+        const rec = {
+          when: new Date().toISOString(),
+          k: c.k,
+          predicted: c.predictedCat,
+          votes: c.votes,
+          mine: { ...myRating },
+          site: { ...(autoRating || {}) },
+          neighbors: c.neighbors.slice(0, 5).map((n) => ({ name: n.name, cat: n.cat, d: Number(n.d.toFixed(2)) })),
+          svg: canvasToInlineSVG(canvas)
+        };
+        const key = "knn_my_drawings";
+        const all = JSON.parse(sessionStorage.getItem(key) || "[]");
+        all.push(rec);
+        sessionStorage.setItem(key, JSON.stringify(all));
+        return all.length;
+      } catch (e) {
+        return -1;
+      }
+    }
+
+    function escapeHtml(t) {
+      return String(t).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function answersSectionHtml() {
+      const blocks = document.querySelectorAll(".research-q");
+      let html = '<div style="margin-top:18px;font-weight:800;color:#115e59;font-size:1.02rem;">התשובות שלי לשאלות החקר</div>';
+      for (let i = 0; i < 4; i++) {
+        const ta = document.getElementById("ans-" + i);
+        const val = ((ta && ta.value) || "").trim();
+        const rq = blocks[i];
+        const qs = rq ? Array.from(rq.querySelectorAll("li")).map((li) => li.textContent.trim()) : [];
+        html += '<div style="margin-top:10px;border-top:1px solid #e2e8f0;padding-top:8px;">';
+        html += '<div style="font-weight:700;font-size:0.92rem;color:#0f172a;">שלב ' + (i + 1) + '</div>';
+        html += '<ol style="margin:4px 0;padding-inline-start:20px;font-size:0.87rem;color:#334155;">' +
+                qs.map((q) => "<li>" + q + "</li>").join("") + "</ol>";
+        html += '<div style="margin-top:4px;font-size:0.9rem;color:#0f172a;white-space:pre-wrap;">' +
+                (val ? escapeHtml(val) : '<span style="color:#94a3b8;">לא נכתבה תשובה</span>') + "</div>";
+        html += "</div>";
+      }
+      return html;
+    }
+
+    function saveAnswers() {
+      try {
+        const arr = [0, 1, 2, 3].map((i) => {
+          const ta = document.getElementById("ans-" + i);
+          return ta ? ta.value : "";
+        });
+        sessionStorage.setItem("knn_answers", JSON.stringify(arr));
+      } catch (e) {}
+    }
+
+    function renderSummary() {
+      const body = document.getElementById("summaryBody");
+      if (!body) return;
+      const c = classifyMyDrawing();
+      const img = canvas.toDataURL("image/png");
+      const rows = FEATS.map((ft) => {
+        const mine = Number(myRating[ft.key]) || 0;
+        const site = Number((autoRating || {})[ft.key]);
+        const hasSite = Number.isFinite(site) && site > 0;
+        const gap = hasSite ? (mine - site) : null;
+        const bg = (gap !== null && Math.abs(gap) >= 2) ? "background:#fef3c7;" : "";
+        return "<tr style=\"" + bg + "\">" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;\">" + ft.name + "</td>" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:center;font-weight:700;\">" + mine + "</td>" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:center;\">" + (hasSite ? site : "-") + "</td>" +
+          "<td style=\"padding:6px 8px;border-bottom:1px solid #e2e8f0;text-align:center;\">" + (gap === null ? "-" : (gap > 0 ? "+" + gap : String(gap))) + "</td>" +
+        "</tr>";
+      }).join("");
+      const shownNeighbors = c.neighbors.slice(0, Math.min(20, c.neighbors.length));
+      const near = shownNeighbors.map((n) =>
+        "<li>" + (n.name ? n.name + " - " : "") + n.cat + " (מרחק " + n.d.toFixed(2) + ")</li>"
+      ).join("");
+      const tallyText = Object.keys(c.votes).sort((a, bb) => c.votes[bb] - c.votes[a])
+        .map((cat) => cat + ": " + c.votes[cat]).join(" | ");
+      body.innerHTML =
+        '<div style="display:flex;gap:14px;align-items:center;margin-bottom:12px;flex-wrap:wrap;">' +
+          '<label style="font-weight:700;color:#115e59;">שם: <input id="summaryName" type="text" style="border:1px solid #cbd5e1;border-radius:8px;padding:6px 10px;font-size:0.95rem;" /></label>' +
+          '<span style="color:#475569;font-size:0.9rem;">' + new Date().toLocaleDateString("he-IL") + '</span>' +
+        '</div>' +
+        '<img src="' + img + '" style="width:100%;border:1px solid #e2e8f0;border-radius:10px;" alt="הציור שלי" />' +
+        '<div style="margin:14px 0;font-size:1.05rem;color:#0f766e;font-weight:800;">סיווג: ' + c.predictedCat + ' (K = ' + c.k + ')</div>' +
+        '<div style="font-weight:700;color:#115e59;margin-bottom:6px;">עשרת המאפיינים</div>' +
+        '<table style="width:100%;border-collapse:collapse;font-size:0.9rem;">' +
+          '<thead><tr style="background:#f0fdfa;color:#115e59;">' +
+            '<th style="padding:6px 8px;text-align:right;">מאפיין</th>' +
+            '<th style="padding:6px 8px;">שלי</th>' +
+            '<th style="padding:6px 8px;">האתר</th>' +
+            '<th style="padding:6px 8px;">פער</th>' +
+          '</tr></thead><tbody>' + rows + '</tbody></table>' +
+        '<div style="margin-top:12px;font-weight:700;color:#115e59;">ההצבעות של ' + c.k + ' השכנים</div>' +
+        '<div style="font-size:0.92rem;color:#334155;">' + tallyText + '</div>' +
+        '<div style="margin-top:10px;font-weight:700;color:#115e59;">השכנים הקרובים וסיווגם</div>' +
+        '<ul style="margin:6px 0 0;padding-inline-start:20px;font-size:0.92rem;">' + near + '</ul>' +
+        answersSectionHtml();
+    }
+
     function initSliders() {
       const area = document.getElementById("slidersArea");
       if (!area) return;
       area.innerHTML = "";
       FEATS.forEach((ft) => {
-        const val = Math.max(1, Math.min(5, Number(rating[ft.key]) || 3));
+        const val = featClamp(rating[ft.key]);
         rating[ft.key] = val;
         const card = document.createElement("div");
         card.className = "slider-card";
@@ -2727,7 +3119,7 @@
             <span>${ft.low}</span>
             <span>${ft.high}</span>
           </div>
-          <input id="in_${ft.key}" type="range" min="1" max="5" step="1" value="${val}" />
+          <input id="in_${ft.key}" type="range" min="0" max="5" step="1" value="${val}" />
         `;
         area.appendChild(card);
 
@@ -2735,8 +3127,9 @@
         const lbl = card.querySelector(".slider-val");
         if (inp) {
           inp.oninput = () => {
-            const v = Math.max(1, Math.min(5, Number(inp.value) || 3));
+            const v = featClamp(inp.value);
             rating[ft.key] = v;
+            myRating[ft.key] = v;
             if (lbl) lbl.textContent = String(v);
             renderUserFeelingFit();
           };
@@ -2757,6 +3150,12 @@
       }
       renderStepper();
       if (activeStep === 2) {
+        rating = Object.fromEntries(FEATS.map((f) => [f.key, 0]));
+        myRating = { ...rating };
+        const st = document.getElementById("featsStatus");
+        if (st) st.textContent = "";
+        const cmp = document.getElementById("featsCompare");
+        if (cmp) { cmp.className = "hidden"; cmp.innerHTML = ""; }
         initSliders();
         renderUserFeelingFit();
       } else if (activeStep === 3) {
@@ -3034,7 +3433,13 @@
     let customSnapshotSvg = "";
 
     let autoRating = makeFullFeatures({ density: 3, motion: 3, contrast: 3, complexity: 3 });
-    let rating = { ...autoRating };
+    let rating = Object.fromEntries(FEATS.map((f) => [f.key, 0]));
+    let myRating = { ...rating };
+    function featClamp(v) {
+      const n = Number(v);
+      if (!Number.isFinite(n)) return 0;
+      return Math.max(0, Math.min(5, Math.round(n)));
+    }
 
     let kParam = 1;
     let foldMode = "5";
@@ -3183,9 +3588,112 @@
       if (autoFillBtn) {
         autoFillBtn.onclick = () => {
           computeAutoRating();
+          const untouched = FEATS.every((ft) => !Number(myRating[ft.key]));
           rating = { ...autoRating };
+          if (untouched) myRating = { ...autoRating };
           syncSliders();
           renderUserFeelingFit();
+          const st = document.getElementById("featsStatus");
+          if (st) st.textContent = "הערכים חושבו מהציור - אפשר לתקן אותם בגרירה";
+          renderFeatsCompare(false);
+        };
+      }
+
+      const classifyMineBtn = document.getElementById("classifyMineBtn");
+      if (classifyMineBtn) {
+        classifyMineBtn.onclick = () => {
+          const c = renderMyClassify();
+          const st = document.getElementById("saveMineStatus");
+          if (st) st.textContent = c ? "סווג לפי K = " + c.k : "";
+        };
+      }
+
+      [0, 1, 2, 3].forEach((i) => {
+        const ta = document.getElementById("ans-" + i);
+        if (ta) ta.addEventListener("input", saveAnswers);
+      });
+      try {
+        const saved = JSON.parse(sessionStorage.getItem("knn_answers") || "[]");
+        if (Array.isArray(saved)) {
+          saved.forEach((v, i) => {
+            const ta = document.getElementById("ans-" + i);
+            if (ta && typeof v === "string") ta.value = v;
+          });
+        }
+      } catch (e) {}
+
+      const openSummaryBtn = document.getElementById("openSummaryBtn");
+      if (openSummaryBtn) {
+        openSummaryBtn.onclick = () => {
+          renderMyClassify();
+          renderSummary();
+          const ov = document.getElementById("summaryOverlay");
+          if (ov) ov.style.display = "flex";
+        };
+      }
+
+      const closeSummaryBtn = document.getElementById("closeSummaryBtn");
+      if (closeSummaryBtn) {
+        closeSummaryBtn.onclick = () => {
+          const ov = document.getElementById("summaryOverlay");
+          if (ov) ov.style.display = "none";
+        };
+      }
+
+      const printSummaryBtn = document.getElementById("printSummaryBtn");
+      if (printSummaryBtn) {
+        printSummaryBtn.onclick = () => { window.print(); };
+      }
+
+      const imgSummaryBtn = document.getElementById("imgSummaryBtn");
+      if (imgSummaryBtn) {
+        imgSummaryBtn.onclick = () => { downloadMyImage(null); };
+      }
+
+      const downloadMineBtn = document.getElementById("downloadMineBtn");
+      if (downloadMineBtn) {
+        downloadMineBtn.onclick = () => {
+          renderMyClassify();
+          const st = document.getElementById("saveMineStatus");
+          if (st) st.textContent = "מכין את התמונה...";
+          downloadMyImage((ok) => {
+            if (st) st.textContent = ok ? "התמונה הורדה" : "ההורדה לא הצליחה";
+          });
+        };
+      }
+
+      const saveMineBtn = document.getElementById("saveMineBtn");
+      if (saveMineBtn) {
+        saveMineBtn.onclick = () => {
+          renderMyClassify();
+          const n = saveMineRecord();
+          const st = document.getElementById("saveMineStatus");
+          if (st) st.textContent = n > 0 ? "נשמר בדפדפן (" + n + " ציורים)" : "השמירה לא הצליחה";
+        };
+      }
+
+      const restoreFeatsBtn = document.getElementById("restoreMyFeatsBtn");
+      if (restoreFeatsBtn) {
+        restoreFeatsBtn.onclick = () => {
+          let rec = null;
+          try {
+            const all = JSON.parse(sessionStorage.getItem("knn_my_feats") || "[]");
+            rec = all.length ? all[all.length - 1] : null;
+          } catch (e) { rec = null; }
+          if (rec && rec.mine) {
+            myRating = { ...myRating, ...rec.mine };
+          }
+          rating = { ...myRating };
+          syncSliders();
+          renderFeatsCompare(false);
+        };
+      }
+
+      const saveFeatsBtn = document.getElementById("saveMyFeatsBtn");
+      if (saveFeatsBtn) {
+        saveFeatsBtn.onclick = () => {
+          computeAutoRating();
+          renderFeatsCompare(true);
         };
       }
     }
@@ -3522,5 +4030,6 @@
     renderUserFeelingFit();
     renderStep4();
   </script>
+
 </body>
 </html>
